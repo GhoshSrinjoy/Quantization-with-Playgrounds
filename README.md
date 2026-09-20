@@ -51,9 +51,12 @@ Experiment with real-time parameter adjustments and see immediate results:
 ### 🎨 Additional Features
 - **Dark/Light Mode**: Comfortable viewing in any environment
 - **Responsive Design**: Works on desktop, tablet, and mobile
-- **Zero Dependencies**: Pure HTML, CSS, and JavaScript
+- **No Setup Required**: Plain HTML, CSS, and JavaScript with a locally bundled Three.js renderer
 - **No Backend Required**: 100% client-side, runs anywhere
 - **Interactive Visualizations**: Charts, graphs, and visual representations
+- **Original 3D Companion**: A procedural CRT character with pointer interaction and precision-responsive screen effects; includes a pause button, reduced-motion support, and a non-WebGL fallback
+- **Distinctive Typography**: Self-hosted Space Grotesk, Instrument Serif, and IBM Plex Mono
+- **Experiment Workspace**: Switch between six methods without losing your settings
 
 ## 🚀 Quick Start
 
@@ -74,15 +77,28 @@ open index.html
 # Or for Linux: xdg-open index.html
 ```
 
-That's it! No build process, no installation, no dependencies.
+That's it! No build process, package installation, or external network requests are needed. Fonts and the Three.js runtime are included in `assets/`.
+
+You can also serve the folder locally with `python -m http.server 4173`, then open `http://localhost:4173`.
+
+### Project files
+
+- `index.html`: Learning content and page structure
+- `styles.css`: Responsive layouts, typography, light and dark themes
+- `app.js`: Quantization demonstrations, calculations, and chart rendering
+- `ui.js`: Navigation, experiment selection, accessible controls, and shared page components
+- `visualizer.js`: Original procedural Three.js character and screen shader
+- `assets/`: Bundled renderer, fonts, favicon, and third-party licenses
 
 ## 📖 How to Use
 
-1. **Navigate** using the top menu bar to explore different topics
+1. **Navigate** using the sidebar, or open the navigation menu on mobile
 2. **Learn** about quantization concepts in the educational pages
 3. **Experiment** with interactive playgrounds to see real-time results
 4. **Toggle** between light and dark themes using the theme button
 5. **Link** directly from method cards to their corresponding playgrounds
+6. **Choose an experiment** in Playgrounds; use arrow keys to move between method tabs
+7. **Meet Q** on the overview page: move your pointer or compare FP16, INT8, and INT4. Use the pause control to stop the animation
 
 ## 🎓 What You'll Learn
 
@@ -99,6 +115,7 @@ That's it! No build process, no installation, no dependencies.
 - **CSS3**: Custom properties (variables), animations, responsive design
 - **JavaScript (ES6+)**: Interactive components, state management, calculations
 - **Canvas API**: Real-time visualizations and charts
+- **Three.js r165**: Original procedural geometry and a custom CRT screen shader; WebGL is optional
 
 ## 📱 Browser Support
 
